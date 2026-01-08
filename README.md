@@ -58,3 +58,57 @@ This project was developed as an academic data-oriented software system and demo
 
 ## Project Structure
 
+url_shortener_desktop/
+├── main.py # Main Tkinter GUI application
+├── database.py # SQLite database connection
+├── models.py # Database table creation
+├── shortener.py # URL shortening logic
+├── redirect_server.py # Local HTTP redirect service
+├── analytics_utils.py # Data analytics (Pandas & NumPy)
+├── visualizations.py # Matplotlib & Plotly visualizations
+├── requirements.txt # Python dependencies
+├── README.md # Project documentation
+└── urls.db # SQLite database (created at runtime)
+
+
+---
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+git clone https://github.com/fortunejr/url_shortener.git
+cd url_shortener
+
+### 2. Create a Virtual Environment
+python -m venv venv
+Activate it
+venv\Scripts\activate
+
+### 3. Install Dependencies
+pip install -r requirements.txt
+
+### 4. Run the Application
+python main.py
+
+### How to Use the Application
+Launch the application.
+Enter a long URL in the input field.
+Click "Shorten URL" to generate a short link.
+Click "Copy Short Link" to copy it to the clipboard.
+Paste the copied link into a browser to be redirected.
+Use the analytics and visualization buttons to explore click data.
+
+### Analytics and Visualization
+The system provides:
+Statistical summaries (average, maximum, standard deviation of clicks)
+Daily click distribution plots
+Clicks per short URL
+Interactive charts using Plotly (opens in browser)
+These features demonstrate applied data analysis using real user-generated data.
+
+### Author
+Name: Akano Fortune
+Course: Computer Engineering
+Institution: Bells University of Technology
+Year: 2025 / 2026 Academic Session
